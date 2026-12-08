@@ -1,0 +1,8 @@
+node_modules/
+.DS_Store
+__MACOSX/
+.env
+.env.*
+dist/
+coverage/
+.vscode/
